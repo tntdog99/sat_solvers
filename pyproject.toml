@@ -1,0 +1,19 @@
+[project]
+name = "sat-solvers"
+version = "0.1.0"
+description = "a bunch of SAT solvers for different things"
+readme = "README.md"
+authors = [
+    { name = "tntdog99", email = "epicghast12@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "ortools>=9.15.6755",
+]
+
+[project.scripts]
+sat-solvers = "sat_solvers:main"
+
+[build-system]
+requires = ["uv_build>=0.12.19,<0.13.0"]
+build-backend = "uv_build"
